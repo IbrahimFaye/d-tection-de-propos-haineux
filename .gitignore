@@ -1,0 +1,15 @@
+# Dépendances Node
+node_modules/
+
+# Modèles IA lourds
+*.safetensors
+*.bin
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+
+# Divers
+.env
+.DS_Store
